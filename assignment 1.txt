@@ -1,0 +1,84 @@
+
+*1. Shopping Bill Calculator*
+A customer buys two products. Get their prices as input and print the total bill, the higher price, and the lower price.
+
+a = float(input())
+b = float(input())
+
+print("Total Bill:", a + b)
+print("Higher Price:", max(a, b))
+print("Lower Price:", min(a, b))
+
+*2. Student Mark Percentage*
+Get the marks obtained and total marks from the user. Calculate the percentage and print it with exactly two decimal places.
+
+marks = float(input())
+total = float(input())
+
+percentage = (marks / total) * 100
+
+print("%.2f" % percentage)
+
+*3. Room Flooring Calculator*
+Get the length and width of a room as decimal values. Calculate the area and perimeter, displaying both with two decimal places.
+
+length = float(input())
+width = float(input())
+
+area = length * width
+perimeter = 2 * (length + width)
+
+print("Area: %.2f" % area)
+print("Perimeter: %.2f" % perimeter)
+
+*4. Delivery Distance Calculator*
+A delivery app records a distance as a decimal number. Get the distance and display the whole-number distance by removing the decimal part without rounding.
+
+distance = float(input())
+
+print(int(distance))
+
+*5. Packaging Calculator*
+A warehouse needs to pack items into boxes that hold a fixed number of items. Get the total number of items and the capacity of one box. Find the minimum number of boxes required.
+
+
+items = int(input())
+capacity = int(input())
+
+boxes = (items + capacity - 1) // capacity
+
+print(boxes)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
